@@ -9,6 +9,32 @@ ShowBreadCrumbs: false
 hideMeta: true
 ---
 
+{{< kf title="Lost hours to an unlabeled LM75 module" date="2026-12-03" type="debug" slug="10" >}}
+
+I was writing a driver for the LM75 temperature sensor. My module had 5 pins and built-in pull-up resistors, but no labels. I couldn't find its pinout online, so I followed a similar module's pinout.
+
+`i2cget` kept failing with "Read failed" (no ACK from the sensor). I checked with i2c-tools and captured the I2C signals on a logic analyzer, but still couldn't find the cause.
+
+Then I checked the pins with a multimeter:
+
+- SDA, SCL and OS each showed 1 kΩ to VCC (the pull-ups)
+- GND showed no resistor to VCC
+
+**Findings**
+
+| Pin | What I assumed | Actual |
+|---|---|---|
+| 1 | VCC | VCC |
+| 2 | GND | SDA |
+| 3 | SDA | SCL |
+| 4 | SCL | OS |
+| 5 | OS | GND |
+
+**Takeaway:** Never assume the pin order on an unlabeled breakout board. Verify its pins first.
+
+Has anyone else lost time to an unlabeled module?
+{{< /kf >}}
+
 {{< kf title="New Blogs" date="2026-07-23" type="info" slug="9" >}}
 Recently I migrated my blog to new hugo theme to organise my blog content efficiently.
 
