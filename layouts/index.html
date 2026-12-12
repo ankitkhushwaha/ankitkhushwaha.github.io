@@ -2,19 +2,19 @@
 
 <section class="hero">
   <div class="recent-articles-header">
-    <h3 class="hero-greeting">{{ .Site.Data.profile.name }}</h3>
+    <h3 class="hero-greeting">{{ hugo.Data.profile.name }}</h3>
 
-    <p class="hero-greeting work">{{ .Site.Data.profile.work }}</p>
+    <p class="hero-greeting work">{{ hugo.Data.profile.work }}</p>
   </div>
 
   <div class="post-entry profile">
     <img
       src="/images/linux.jpeg"
-      alt="{{ .Site.Data.profile.name }}"
+      alt="{{ hugo.Data.profile.name }}"
       class="profile-image"
     />
 
-    <div class="profile-text">{{ .Site.Data.profile.bio | safeHTML }}</div>
+    <div class="profile-text">{{ hugo.Data.profile.bio | safeHTML }}</div>
   </div>
 
 <div class="klog">
@@ -30,11 +30,11 @@
   </div>
 
   <ul>
-    {{ with .Site.Data.profile.links.kernel_commits }}
+    {{ with hugo.Data.profile.links.kernel_commits }}
     <li>
       <a href="{{ . }}" class="hero-link"> Upstream Linux Kernel commits </a>
     </li>
-    {{ end }} {{ with .Site.Data.profile.links.patches }}
+    {{ end }} {{ with hugo.Data.profile.links.patches }}
     <li>
       <a href="{{ . }}" class="hero-link"> Kernel Patches </a>
     </li>
@@ -67,19 +67,19 @@
     <a href="/resources" class="hero-link"> Resources </a>
   </li>
 
-  {{ with .Site.Data.profile.links.github }}
+  {{ with hugo.Data.profile.links.github }}
   <li>
     <a href="{{ . }}" class="hero-link"> Github </a>
   </li>
-  {{ end }} {{ with .Site.Data.profile.links.linkedin }}
+  {{ end }} {{ with hugo.Data.profile.links.linkedin }}
   <li>
     <a href="{{ . }}" class="hero-link"> Linkedin </a>
   </li>
-  {{ end }} {{ with .Site.Data.profile.links.X }}
+  {{ end }} {{ with hugo.Data.profile.links.X }}
   <li>
     <a href="{{ . }}" class="hero-link"> X (Twitter) </a>
   </li>
-  {{ end }} {{ with .Site.Data.profile.Contact.Email }}
+  {{ end }} {{ with hugo.Data.profile.Contact.Email }}
   <li>
     <a href="mailto:{{ . }}" class="hero-link"> Email </a>
   </li>
