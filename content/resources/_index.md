@@ -20,6 +20,8 @@ weight: 2
 
 **LF-Live-Mentorship-Series** - https://events.linuxfoundation.org/lf-live-mentorship-series/
 
+**Bootline Conferences** - https://bootlin.com/pub/conferences/
+
 **Kernel Core Analysis** - http://jake.dothome.co.kr/
 
 **Javier Carrasco blog** - https://hackerbikepacker.com/
