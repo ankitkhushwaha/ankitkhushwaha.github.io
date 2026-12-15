@@ -1,11 +1,11 @@
 greeting: "Hi!"
 name: "Ankit Khushwaha"
 headline: "Linux Kernel Contributor"
-work: "LFX’25 mentee (Linux kernel), IIT Dharwad ’26"
+work: "LFX’25 mentee (Linux kernel), IIT Dharwad ’27"
 
 bio: >
-  Linux kernel contributor (upstream patches), LFX’25 mentee. 
-  I build and debug low-level systems, 
+  Linux kernel contributor (upstream patches), LFX’25 mentee.
+  I build and debug low-level systems,
   focusing on kernel internals and device drivers.
 
 links:
@@ -13,7 +13,7 @@ links:
   github: "https://github.com/ankitkhushwaha"
   linkedin: "https://www.linkedin.com/in/ankit-khushwaha/"
   X: "https://x.com/ankit_kdev"
-  patches: "https://lore.kernel.org/all/?q=ankitkhushwaha.linux@gmail.com"
-  kernel_commits: "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&q=ankitkhushwaha.linux%40gmail.com"
+  patches: "https://lore.kernel.org/all/?q=Ankit+Khushwaha"
+  kernel_commits: "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&q=ankit+khushwaha"
 Contact:
   Email: "ankitkhushwaha.dev@gmail.com"
